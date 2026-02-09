@@ -63,6 +63,10 @@ library(ggplot2)
 library(dplyr)
 ```
 
+## Mathematics uptake
+
+![](images/2026-02-10-10-02-11.png){fig-align="center"}
+
 ## Teaching coding in modern statistics
 
 The Business Analytics program at Monash University is _data first_
@@ -74,6 +78,7 @@ Students learn coding from week 1 of their degree, and are working with data fro
 ::: {.fragment}
 This means that students see code as _part of their understanding_, rather than as a result of their understanding
 :::
+
 
 ## A typical introductory tutorial
 
